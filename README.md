@@ -247,6 +247,7 @@ Consistent daily practice of LeetCode problems in Java. Building strong problem-
 | [3871-count-commas-in-range-ii](https://github.com/Ad-535/leetcode--dsa-in-java/tree/main/3871-count-commas-in-range-ii/) | Medium |
 | [3875-construct-uniform-parity-array-i](https://github.com/Ad-535/leetcode--dsa-in-java/tree/main/3875-construct-uniform-parity-array-i/) | Easy |
 | [3876-construct-uniform-parity-array-ii](https://github.com/Ad-535/leetcode--dsa-in-java/tree/main/3876-construct-uniform-parity-array-ii/) | Medium |
+| [3894-traffic-signal-color](https://github.com/Ad-535/leetcode--dsa-in-java/tree/main/3894-traffic-signal-color/) | Easy |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -306,6 +307,7 @@ Consistent daily practice of LeetCode problems in Java. Building strong problem-
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/Ad-535/leetcode--dsa-in-java/tree/main/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii/) | Medium |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/Ad-535/leetcode--dsa-in-java/tree/main/3863-minimum-operations-to-sort-a-string/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/Ad-535/leetcode--dsa-in-java/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
+| [3894-traffic-signal-color](https://github.com/Ad-535/leetcode--dsa-in-java/tree/main/3894-traffic-signal-color/) | Easy |
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -614,6 +616,7 @@ Consistent daily practice of LeetCode problems in Java. Building strong problem-
 | [3379-transformed-array](https://github.com/Ad-535/leetcode--dsa-in-java/tree/main/3379-transformed-array/) | Easy |
 | [3498-reverse-degree-of-a-string](https://github.com/Ad-535/leetcode--dsa-in-java/tree/main/3498-reverse-degree-of-a-string/) | Easy |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Ad-535/leetcode--dsa-in-java/tree/main/3867-sum-of-gcd-of-formed-pairs/) | Medium |
+| [3894-traffic-signal-color](https://github.com/Ad-535/leetcode--dsa-in-java/tree/main/3894-traffic-signal-color/) | Easy |
 ## Memoization
 | Problem Name | Difficulty |
 | ------- | ------- |
